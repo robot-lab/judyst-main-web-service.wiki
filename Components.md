@@ -18,16 +18,14 @@
 
 В данной компоненте реализованы механизмы для получения данных для последующего анализа. Краулер обращается к свободным хранилищам юридических текстов и затем передаёт компонентам для анализа и выявления ссылок.
 
-Участники: []()
+Участники: [Александр Родионов](https://github.com/Rexarrior)
 
 ## [Link analysis](https://github.com/robot-lab/jydyst-link-analysis)
 
-<!-- Необходимо заполнить. -->
-
-Участники: []()
+Участники: [Александр Родионов](https://github.com/Rexarrior), [Олег Наволоцкий](https://github.com/mehwhatever0), [Виталий Гришутин](https://github.com/Drokonor)
 
 ## [Research](https://github.com/robot-lab/judyst-research)
 
 Не является компонентой как таковой. Служит исключительно для исследовательских целей таких как, проверка гипотез, тестирование новых алгоритмов и т.п.
 
-Участники: [Ульяна](https://github.com/MrsBadger), [Эмилия Рахматуллина](https://github.com/Rahmatullina)
+Участники: [Ульяна](https://github.com/MrsBadger), [Эмилия Рахматуллина](https://github.com/Rahmatullina), [Александр Гоготов](https://github.com/Sasha-BabyBird)
