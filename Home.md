@@ -1,1 +1,1 @@
-Welcome to the judyst-main-web-service wiki!
+Welcome to the Judyst wiki!
