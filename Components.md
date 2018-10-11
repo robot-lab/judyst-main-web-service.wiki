@@ -22,6 +22,8 @@
 
 ## [Link analysis](https://github.com/robot-lab/jydyst-link-analysis)
 
+Компонента посвящена выявлению перекрестных ссылок и дальнейшему их анализу. 
+
 Участники: [Александр Родионов](https://github.com/Rexarrior), [Олег Наволоцкий](https://github.com/mehwhatever0), [Виталий Гришутин](https://github.com/Drokonor)
 
 ## [Research](https://github.com/robot-lab/judyst-research)
