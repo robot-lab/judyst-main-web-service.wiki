@@ -7,7 +7,7 @@
 
 ### Устройство задач
 
-Если Вы не ознакомились с устройством нашей системы labels для, _крайне_ рекомендуется это [сделать](https://github.com/robot-lab/judyst-main-web-service/wiki/Issues-labels-system).
+Если Вы не ознакомились с устройством нашей системы labels для issues, _крайне_ рекомендуется это [сделать](https://github.com/robot-lab/judyst-main-web-service/wiki/Issues-labels-system).
 
 ### Начало работы
 
