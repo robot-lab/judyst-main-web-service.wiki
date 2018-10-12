@@ -44,7 +44,7 @@
 
    * Откройте страницу Вашей ветки на github;
 
-   * Нажмите **compare & pull request** либо **new pull requst**;
+   * Нажмите **Compare & Pull request** либо **New pull requst**;
 
    * Добавьте описание к Вашему pull request, указав с помощью цитирования по знаку # те issues, которые Вы решаете этим pull request-ом;
 
