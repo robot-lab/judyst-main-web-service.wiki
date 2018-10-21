@@ -1,4 +1,5 @@
 # Utils
+
 [decorators](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#decorators)
 
 [functions](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#functions)
@@ -6,9 +7,13 @@
 [exceptions](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#exceptions)
 
 ## Decorators
+
 [redirect_if_authorize](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#redirect_if_authorize)
 
 ### redirect_if_authorize
+
+#### Описание
+
 **Декоратор** описывающий следующее поведение:
 * если пользователь зарегистрирован и пытается перейти по данной ссылке, то переадресация на главную страницу
 * если пользователь не авторизован, то выполнение функции.
@@ -19,12 +24,17 @@
 **result:**
 * `redirect('\')`, в случае если пользователь авторизирован
 * `result`  функции, если же нет
+
 ## Functions
+
 [get_token](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#get_token)
 
 [validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#validate)
 
 ### get_token
+
+#### Описание
+
 **функция** для генерации token'a
 
 **parameters**
@@ -33,7 +43,11 @@
 
 **result** 
 * token - уникальный объект для индентификации пользователя
+
 ### validate
+
+#### Описание
+
 **функция** для валидации json объектов
 
 **parameters**
@@ -43,10 +57,15 @@
 **result** 
 * False - если все верно
 * True - если же поле отсутствует
+
 ## Exceptions
+
 [ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
 
 ### ErrorResponse
+
+#### Описание
+
 **класс** описывающий пакеты ошибок
 
 **methods**
