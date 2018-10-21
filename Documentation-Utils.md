@@ -65,6 +65,8 @@
 
 [ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
 
+***
+
 ### ErrorResponse
 
 #### Описание
