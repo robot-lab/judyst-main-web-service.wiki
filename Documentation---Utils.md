@@ -25,6 +25,14 @@
 [validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#validate)
 
 ### get_token
+**функция** для генерации token'a
+
+**parameters**
+* username - уникальный логин пользователя
+* password - пароль пользователя
+
+**result** 
+* token - уникальный объект для индентификации пользователя
 ### validate
 ## Exceptions
 [ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
