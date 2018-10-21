@@ -21,6 +21,11 @@
 * `result`  функции, если же нет
 ## Functions
 ## Exceptions
-
+[ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
 
 ### ErrorResponse
+**класс** описывающий пакеты ошибок
+
+**methods**
+* __init__() - метод инициализации класса - создает `response`
+* not_valid() - возвращает `response` с ошибкой 400 и определенным json пакетом
