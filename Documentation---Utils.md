@@ -21,3 +21,6 @@
 * `result`  функции, если же нет
 ## Functions
 ## Exceptions
+
+
+### ErrorResponse
