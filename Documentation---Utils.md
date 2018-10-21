@@ -34,6 +34,15 @@
 **result** 
 * token - уникальный объект для индентификации пользователя
 ### validate
+**функция** для валидации json объектов
+
+**parameters**
+* data - json пакет для валидации
+* fields - обязательные поля
+
+**result** 
+* False - если все верно
+* True - если же поле отсутствует
 ## Exceptions
 [ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
 
