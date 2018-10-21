@@ -10,18 +10,19 @@
 
 [redirect_if_authorize](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#redirect_if_authorize)
 
+***
+
 ### redirect_if_authorize
 
 #### Описание
-
 **Декоратор** описывающий следующее поведение:
 * если пользователь зарегистрирован и пытается перейти по данной ссылке, то переадресация на главную страницу
 * если пользователь не авторизован, то выполнение функции.
 
-**parameters:**
+#### Parameters
 * `func` - метод класса который необходимо декорировать, принимающий такие поля как `self` и `request`
 
-**result:**
+#### Result
 * `redirect('\')`, в случае если пользователь авторизирован
 * `result`  функции, если же нет
 
@@ -31,30 +32,32 @@
 
 [validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#validate)
 
+***
+
 ### get_token
 
 #### Описание
-
 **функция** для генерации token'a
 
-**parameters**
+#### Parameters
 * username - уникальный логин пользователя
 * password - пароль пользователя
 
-**result** 
+#### Result
 * token - уникальный объект для индентификации пользователя
+
+***
 
 ### validate
 
 #### Описание
-
 **функция** для валидации json объектов
 
-**parameters**
+#### Parameters
 * data - json пакет для валидации
 * fields - обязательные поля
 
-**result** 
+#### Result
 * False - если все верно
 * True - если же поле отсутствует
 
@@ -65,9 +68,8 @@
 ### ErrorResponse
 
 #### Описание
-
 **класс** описывающий пакеты ошибок
 
-**methods**
+#### Methods
 * `__init__()` - метод инициализации класса - создает `response`
 * `not_valid()` - возвращает `response` с ошибкой 400 и определенным json пакетом
