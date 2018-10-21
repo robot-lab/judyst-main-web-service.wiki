@@ -20,6 +20,12 @@
 * `redirect('\')`, в случае если пользователь авторизирован
 * `result`  функции, если же нет
 ## Functions
+[get_token](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#get_token)
+
+[validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#validate)
+
+### get_token
+### validate
 ## Exceptions
 [ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation---Utils#errorresponse)
 
