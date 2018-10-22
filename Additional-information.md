@@ -8,7 +8,15 @@
 - формализованное [техническое задание проекта](https://docs.google.com/document/d/1uHE--82s5gRPTpH8s4uvTGdGWtdVWcQP2jxvx77yf0Y/edit?usp=sharing);
 - грубое [описание архитектуры](https://docs.google.com/document/d/1lnhKqbg78IRN5FKSalgrbb4gTP2BnJ9KkiG4Uu7rIJQ/edit?usp=sharing);
 - черновой [road map проекта](https://drive.google.com/file/d/1h3jojF-6-ESsj65NLYYiRE_1qou_iq7q/view?usp=sharing);
-- оригинальное [задание от коллег с юридического факультета](https://docs.google.com/document/d/18wA-sbYcXxC2Kp0a2y7eK1JDbhZ-f06uD_lZI9i3aLA/edit?usp=sharing).
+- оригинальное [задание от коллег с юридического факультета](https://docs.google.com/document/d/18wA-sbYcXxC2Kp0a2y7eK1JDbhZ-f06uD_lZI9i3aLA/edit?usp=sharing);
+- сформированная [модель пользователя](https://docs.google.com/document/d/1vnavh7tkKxfvMN32qlIEy7BUbqQOD9zVBy1OhkKIG9U/edit?usp=sharing);
+- сформированная [модель организации](https://docs.google.com/document/d/1EqSGHGNXRT2QWa4D7HMH8m1DTy_z_sNMzP837hXCG5Y/edit?usp=sharing);
+- формат передачи [запроса из строки поиска](https://docs.google.com/document/d/1PEbfuDBjgcL0DNrnj_Cas8y_T16RUB1M2hBTrsrbQeg/edit?usp=sharing);
+- спецификация для тестирования [по модулю авторизации](https://docs.google.com/document/d/1-4nZGqIPjDMmltc8FQNX4AkdokIqZp2oisPUenTQiZo/edit?usp=sharing);
+- описание [API авторизации](https://docs.google.com/spreadsheets/d/1ILDIR0_LEIYinvhQHQs-mMdu03_QqHtoJjJKVxAH-nY/edit?usp=sharing);
+- рисунок примерной [модели процесса регистрации](https://drive.google.com/file/d/1apiKO8GFX6YmbPPbc4mdZOmXaW9y77IX/view?usp=sharing).
+
+Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/drive/folders/1qOWdM8fihcK_MYxrY-r7-E0bE3UjWelj?usp=sharing).
 
 ## Замечание
 
