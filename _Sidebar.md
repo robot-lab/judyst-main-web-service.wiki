@@ -6,6 +6,7 @@
   - [Business & system analyst's instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Business-&-system-analyst's-instruction)
   - [Development instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Development-instruction)
   - [Research Instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Team-members)
+  - [Test instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Test-instruction)
   - [Issues labels system](https://github.com/robot-lab/judyst-main-web-service/wiki/Issues-labels-system)
 - [Team members](https://github.com/robot-lab/judyst-main-web-service/wiki/Test-instruction)
 - [Components](https://github.com/robot-lab/judyst-main-web-service/wiki/Components)
