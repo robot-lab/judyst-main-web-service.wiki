@@ -31,7 +31,7 @@
 #### Параметры
 
 1. self — представление класса;
-2. request — web запрос, содержит поля `first_name, last_name, email, password, organization`
+2. request — web запрос, содержит поля `first_name, last_name, email, password, organization`.
 
 #### Возвращает
 
@@ -48,7 +48,7 @@
 #### Параметры
 
 1. self — представление класса;
-2. request — web запрос, содержит поля `email, password`
+2. request — web запрос, содержит поля `email, password`.
 
 #### Возвращает
 
