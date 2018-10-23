@@ -8,7 +8,7 @@
   - [Research Instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Team-members)
   - [Test instruction](https://github.com/robot-lab/judyst-main-web-service/wiki/Test-instruction)
   - [Issues labels system](https://github.com/robot-lab/judyst-main-web-service/wiki/Issues-labels-system)
-- [Team members](https://github.com/robot-lab/judyst-main-web-service/wiki/Test-instruction)
+- [Team members](https://github.com/robot-lab/judyst-main-web-service/wiki/Team-members)
 - [Components](https://github.com/robot-lab/judyst-main-web-service/wiki/Components)
 - Documentation
   - [Utils](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils)
