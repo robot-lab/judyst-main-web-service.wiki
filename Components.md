@@ -6,7 +6,7 @@
 
 Главная составляющая проекта. Эта компонента объединяет все остальные и в ней мы проводим сборку системы. Также здесь находится web сервис, предоставляющий доступ конечным пользователям к инструментам по анализу юридических текстов.
 
-Участники: [Данила Гусев](https://github.com/danila19991), [Лев Коваленко](https://github.com/levozavr), [Артём Зыков](https://github.com/Kn1MS)
+Участники: [Данила Гусев](https://github.com/danila19991), [Лев Коваленко](https://github.com/levozavr), [Артём Зыков](https://github.com/Kn1MS), [Василий Васильев](https://github.com/vasar007)
 
 ## [Web crawler](https://github.com/robot-lab/judyst-web-crawler)
 
