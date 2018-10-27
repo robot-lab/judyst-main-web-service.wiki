@@ -14,7 +14,8 @@
 - формат передачи [запроса из строки поиска](https://docs.google.com/document/d/1PEbfuDBjgcL0DNrnj_Cas8y_T16RUB1M2hBTrsrbQeg/edit?usp=sharing);
 - спецификация для тестирования [по модулю авторизации](https://docs.google.com/document/d/1-4nZGqIPjDMmltc8FQNX4AkdokIqZp2oisPUenTQiZo/edit?usp=sharing);
 - описание [API авторизации](https://docs.google.com/spreadsheets/d/1ILDIR0_LEIYinvhQHQs-mMdu03_QqHtoJjJKVxAH-nY/edit?usp=sharing);
-- рисунок примерной [модели процесса регистрации](https://drive.google.com/file/d/1apiKO8GFX6YmbPPbc4mdZOmXaW9y77IX/view?usp=sharing).
+- рисунок примерной [модели процесса регистрации](https://drive.google.com/file/d/1apiKO8GFX6YmbPPbc4mdZOmXaW9y77IX/view?usp=sharing);
+- [приёмочный тест для API авторизации](https://docs.google.com/spreadsheets/d/1d7zP1-Gwc1PHyLWti2HwwYdHMuAHOu4AovmjWwH_xkw/edit?usp=sharing).
 
 Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/drive/folders/1qOWdM8fihcK_MYxrY-r7-E0bE3UjWelj?usp=sharing).
 
