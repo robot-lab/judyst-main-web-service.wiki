@@ -17,7 +17,7 @@
 - рисунок примерной [модели процесса регистрации](https://drive.google.com/file/d/1apiKO8GFX6YmbPPbc4mdZOmXaW9y77IX/view?usp=sharing);
 - [приёмочный тест для API авторизации](https://docs.google.com/spreadsheets/d/1d7zP1-Gwc1PHyLWti2HwwYdHMuAHOu4AovmjWwH_xkw/edit?usp=sharing).
 - [Прогресс проекта](https://drive.google.com/file/d/1NKQuSj0lS76C8Sb8XklT_qFf1wSJdPJg/view?usp=sharing)
-Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/drive/folders/1qOWdM8fihcK_MYxrY-r7-E0bE3UjWelj?usp=sharing).
+- Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/drive/folders/1qOWdM8fihcK_MYxrY-r7-E0bE3UjWelj?usp=sharing).
 
 ## Замечание
 
