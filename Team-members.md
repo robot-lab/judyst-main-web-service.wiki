@@ -29,11 +29,6 @@
 - роль: разработчик, DevOps;
 - область работы: всё и по чуть-чуть.
 
-[Ульяна](https://github.com/MrsBadger):
-
-- роль: разработчик, исследователь;
-- область работы: анализ и обработка данных.
-
 ## Вторая команда
 
 Технологический стек команды указан [здесь](https://docs.google.com/spreadsheets/d/1WF5aOKgt6nHG6U-Nb2WE4paC0xnT01zt_MHTR6G4lAo/edit?usp=sharing).
