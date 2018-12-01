@@ -18,7 +18,7 @@
 - [приёмочный тест для API авторизации](https://docs.google.com/spreadsheets/d/1d7zP1-Gwc1PHyLWti2HwwYdHMuAHOu4AovmjWwH_xkw/edit?usp=sharing).
 - [Прогресс проекта](https://drive.google.com/file/d/1NKQuSj0lS76C8Sb8XklT_qFf1wSJdPJg/view?usp=sharing)
 - [Парсинг кодексов](https://docs.google.com/document/d/12YquRyTF_FXwDGa_UEIQjVb_lsgYUNctmhWGqGxlc4c/edit)
-- Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/drive/folders/1qOWdM8fihcK_MYxrY-r7-E0bE3UjWelj?usp=sharing).
+- Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/open?id=1yd0h9pa6K4y7xasXIRYrf3Gza_vKlyYB).
 
 ## Замечание
 
