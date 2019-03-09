@@ -21,6 +21,13 @@
 - [UML-диаграмма](https://drive.google.com/open?id=1LspUrra61Nuz7hPap5ZH2thAP1wJL7ha)
 - Ссылка на Google Drive со всеми документами [проекта](https://drive.google.com/open?id=1yd0h9pa6K4y7xasXIRYrf3Gza_vKlyYB).
 
+## Новые артефакты (03.2019 — current)
+
+Список материалов, которые команда подготовила в рамках перехода на новую архитектуру системы:
+
+- [Как будет использоваться Solr](https://docs.google.com/document/d/1KkRzHz96pvSOECe3RFRhwcSA4EzbaAkEu2ANJIZPzC0/edit?usp=sharing);
+- [Информационная система для анализа текстов судебных решений](https://docs.google.com/document/d/1ijtxPQ21i41G4GHCZwD0bIQg_6oHF1IGqWnCm0KVkBE/edit?usp=sharing).
+
 ## Замечание
 
 **ВНИМАНИЕ!** Указанные здесь документы могут быть устаревшими, поэтому перед их использованием в создании issues или чего-то другого уточните текущий статус документов у руководителей команд.
