@@ -26,7 +26,7 @@
 Список материалов, которые команда подготовила в рамках перехода на новую архитектуру системы:
 
 - [Как будет использоваться Solr](https://docs.google.com/document/d/1KkRzHz96pvSOECe3RFRhwcSA4EzbaAkEu2ANJIZPzC0/edit?usp=sharing);
-- [Информационная система для анализа текстов судебных решений](https://docs.google.com/document/d/1ijtxPQ21i41G4GHCZwD0bIQg_6oHF1IGqWnCm0KVkBE/edit?usp=sharing).
+- [Проектирование и разработка ИС для анализа текстов судебных решений](https://docs.google.com/document/d/1jAIj218oiARhF7TabX2GHlScmAdVV2Nj3n4J1Ohs4lw/edit?usp=sharing).
 
 ## Замечание
 
