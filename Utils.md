@@ -1,14 +1,14 @@
 # Utils
 
-[decorators](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#decorators)
+[decorators](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#decorators)
 
-[functions](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#functions)
+[functions](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#functions)
 
-[exceptions](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#exceptions)
+[exceptions](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#exceptions)
 
 ## Decorators
 
-[redirect_if_authorize](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#redirect_if_authorize)
+[redirect_if_authorize](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#redirect_if_authorize)
 
 ***
 
@@ -31,9 +31,9 @@
 
 ## Functions
 
-[get_token](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#get_token)
+[get_token](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#get_token)
 
-[validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#validate)
+[validate](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#validate)
 
 ***
 
@@ -71,7 +71,7 @@
 
 ## Exceptions
 
-[ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-Utils#errorresponse)
+[ErrorResponse](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils#errorresponse)
 
 ***
 
