@@ -11,5 +11,5 @@
 - [Team members](https://github.com/robot-lab/judyst-main-web-service/wiki/Team-members)
 - [Components](https://github.com/robot-lab/judyst-main-web-service/wiki/Components)
 - Documentation
-  - [Utils](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-—-Utils)
-  - [UserViewSet](https://github.com/robot-lab/judyst-main-web-service/wiki/Documentation-—-UserViewSet)
+  - [Utils](https://github.com/robot-lab/judyst-main-web-service/wiki/Utils)
+  - [UserViewSet](https://github.com/robot-lab/judyst-main-web-service/wiki/UserViewSet)
